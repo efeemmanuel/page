@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Website</title>
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(270deg, skyblue #87ceeb, #c2e2fb, hsl(217, 96%, 81%));
+      background-size: 800% 800%;
+      animation: gradientBG 15s ease infinite;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      overflow-x: hidden;
+      text-align: center;
+      color: yellowgreen;
+      border: 6px solid #b8da20;
+      margin-bottom: 20px;
+      animation: pulse 2s infinite;
+      box-shadow: 0 0 30px rgba(255,255,255,0.5);
+    }
+    #birthday-card ul {
+      list-style: none;
+      margin-top: 15px;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    #birthday-card li {
+      background: black
+      background: blueviolet;
+      transform: translateX(-50%);
+    }
+    @keyframes floatUp {
+      from { transform: translateY(100vh); }
+      to { transform: translateY(-120vh); }
+    }
+
+    /* Confetti */
+    .confetti {
+      position: fixed;
+      width: 10px;
+      height: 10px;
+      top: -10px;
+      animation: fall linear infinite;
+      opacity: 0.8;
+    }
+    @keyframes fall {
+      0% { transform: translateY(0) rotate(0); }
+      100% { transform: translateY(100vh) rotate(720deg); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Birthday Card -->
+  <div id="birthday-card">
+    <img src="./img/WhatsApp Image 2025-09-15 at 08.57.02_87fc9f6e.jpg" alt="Elevator" style="width:400px;height:400px;">
+    <h1>Happy Birthday,Ezinwa! 🎂🎉</h1>
+    <h4>Happy birthday to you my brother 💖</h4>
+    <ul>
+      <li>On this day,I hope your day is filled with everything you love,I cherish all the memories we've made together.
+        <br>I admire your strength,kindness and sense of humor.You are a star,keep shining.I wish you the very best</li>
+    
+    </ul>
+  </div>
+
+  <!-- Balloons -->
+  <div class="balloon" style="left:10%; background: radial-gradient(circle at 30% 30%, #fff, #ff4081); animation-duration: 9s;"></div>
+  <div class="balloon" style="left:30%; background: radial-gradient(circle at 30% 30%, #fff, #ffeb3b); animation-duration: 12s;"></div>
+  <div class="balloon" style="left:50%; background: radial-gradient(circle at 30% 30%, #fff, #4caf50); animation-duration: 10s;"></div>
+  <div class="balloon" style="left:70%; background: radial-gradient(circle at 30% 30%, #fff, #2196f3); animation-duration: 11s;"></div>
+  <div class="balloon" style="left:85%; background: radial-gradient(circle at 30% 30%, #fff, #9c27b0); animation-duration: 13s;"></div>
+
+  <!-- Confetti -->
+  <div class="confetti" style="left:5%; background:#ff4081; width:8px; height:8px; animation-duration:4s;"></div>
+  <div class="confetti" style="left:20%; background:#ffeb3b; animation-duration:3s;"></div>
+  <div class="confetti" style="left:40%; background:#4caf50; width:12px; height:12px; animation-duration:5s;"></div>
+  <div class="confetti" style="left:60%; background:#2196f3; animation-duration:4.5s;"></div>
+  <div class="confetti" style="left:80%; background:#9c27b0; width:9px; height:9px; animation-duration:3.5s;"></div>
+
+</body>
+</html>
